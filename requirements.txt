@@ -1,0 +1,8 @@
+streamlit
+google-genai
+arxiv
+python-dotenv
+pandas
+markdown
+rich
+requests
